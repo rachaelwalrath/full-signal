@@ -27,24 +27,12 @@ function blogPosts() {
   }).sort((a, b) => b.date.localeCompare(a.date) || a.label.localeCompare(b.label));
 }
 
+// Pages that stay live but are unlinked from the menus and footer (CCB-15, 2026-12-02: the site sells
+// only the AI Assessment, plus the CRM line). Reached by direct link, printed slugs and redirects.
+const UNLINKED = new Set(['advisory.html', 'ai-rollout.html', 'training.html', 'lab.html', 'webinar.html', 'starter-kit.html', 'events.html']);
+
 // The header groups, in order. Footer columns use the same labels.
 const GROUPS = [
-  { id: 'advisory', label: 'Advisory', items: [
-    { href: '/advisory', label: 'Advisory packages' },
-    { href: '/ai-rollout', label: 'Team Claude Rollout' },
-  ], footExtra: [
-    { href: '/advisory#check', label: 'AI Assessment' },
-    { href: '/advisory#audit', label: 'Signal Audit' },
-    { href: '/advisory#sprint', label: 'Signal Sprint' },
-    { href: '/advisory#brain', label: 'Signal Brain' },
-  ] },
-  { id: 'training', label: 'Training', items: [
-    { href: '/training', label: 'Claude training' },
-    { href: '/lab', label: 'AI Workshop for Small and Medium Businesses' },
-    { href: '/webinar', label: 'Free webinar' },
-    { href: '/starter-kit', label: 'AI Employee Starter Kit' },
-    { href: '/events', label: 'Events' },
-  ] },
   { id: 'crm', label: 'CRM', items: [
     { href: '/crm-scalability-assessment', label: 'HubSpot or Salesforce?' },
     { href: '/salesforce', label: 'Salesforce for Small and Medium Businesses' },
@@ -148,5 +136,5 @@ for (const file of walk(root)) {
 const listed = new Set([...GROUPS.flatMap(g => g.items.map(i => i.href)), ...TOP.map(i => i.href), '/']);
 console.log('page'.padEnd(60), 'status'.padEnd(10), 'in menus');
 for (const [file, status] of report) {
-  console.log(file.padEnd(60), status.padEnd(10), NOT_IN_MENUS.has(file) ? 'no (kept out on purpose)' : listed.has(urlOf(file)) ? 'yes' : 'NO');
+  console.log(file.padEnd(60), status.padEnd(10), NOT_IN_MENUS.has(file) ? 'no (kept out on purpose)' : UNLINKED.has(file) ? 'no (unlinked, CCB-15)' : listed.has(urlOf(file)) ? 'yes' : 'NO');
 }

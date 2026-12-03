@@ -15,7 +15,7 @@
     { id: 'scheduling', name: 'Scheduling and calendar back-and-forth', hours: 1 },
     { id: 'invoicing', name: 'Invoicing and payment chasing', hours: 1 }
   ];
-  var PRICE = 999, WEEKS_PER_YEAR = 48, DEFAULT_RATE = 150;
+  var PRICE = 799, WEEKS_PER_YEAR = 48, DEFAULT_RATE = 150;
   var arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -61,7 +61,7 @@
           '<div><dt>What that is worth per year</dt><dd data-out="worth">$0</dd></div>' +
           '<div><dt>Weeks until the AI Assessment pays for itself</dt><dd data-out="payback">Pick a task</dd></div>' +
         '</dl>' +
-        '<p class="roi-promise">The AI Assessment is $999, and if it does not find you five hours a week, you do not pay.</p>' +
+        '<p class="roi-promise">The AI Assessment is $799, and if it does not find you five hours a week, you do not pay.</p>' +
         '<p class="roi-small">Illustrative estimate based on the numbers you entered. Your results depend on your business.</p>' +
       '</div>' +
       '<p class="roi-small roi-source">Outside research, not Full Signal results.</p>' +

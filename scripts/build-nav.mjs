@@ -13,7 +13,7 @@ import path from 'node:path';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 
 // Pages kept out of the menus on purpose. They are reached through a sign-up or an event, not browsing.
-const NOT_IN_MENUS = new Set(['gmac.html', 'ai-rollout/checklist.html', 'starter-kit/kit.html']);
+const NOT_IN_MENUS = new Set(['gmac.html', 'ai-rollout/checklist.html', 'starter-kit/kit.html', 'use-cases/cpa-firm-overdue-invoices.html']);
 // Pages the script does not touch at all (no site header of their own).
 const SKIP_FILES = new Set(['gmac.html', 'ai-rollout/checklist.html']);
 
@@ -38,6 +38,8 @@ const GROUPS = [
     { href: '/salesforce', label: 'Salesforce for Small and Medium Businesses' },
     { href: '/iris', label: 'Iris' },
   ] },
+  // a plain link in the bar, not a dropdown (CCB-17)
+  { id: 'use-cases', link: { href: '/use-cases', label: 'Use cases' } },
   { id: 'blog', label: 'Blog', items: [{ href: '/blog', label: 'All posts' }, ...blogPosts()] },
 ];
 const TOP = [
@@ -46,6 +48,7 @@ const TOP = [
 ];
 const COMPANY = [
   { href: '/', label: 'Home' },
+  { href: '/use-cases', label: 'Use cases' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
   { href: 'https://meetings-na2.hubspot.com/rwalrath/bring-your-questions', label: 'Free Q&amp;A call', external: true },
@@ -64,6 +67,7 @@ const link = (it, here) => it.external
 
 function desktop(here) {
   const groups = GROUPS.map(g => {
+    if (g.link) return `<li>${link(g.link, here)}</li>`;
     const isCur = g.items.some(i => i.href === here);
     return `<li class="fsn-group${isCur ? ' is-current' : ''}"><button type="button" class="fsn-parent" aria-expanded="false" aria-controls="fsn-g-${g.id}">${g.label}${CHEVRON}</button>` +
       `<ul class="fsn-sub" id="fsn-g-${g.id}" hidden>${g.items.map(i => `<li>${link(i, here)}</li>`).join('')}</ul></li>`;
@@ -74,7 +78,7 @@ function desktop(here) {
 
 function mobile(here) {
   const home = `<li>${link({ href: '/', label: 'Home' }, here)}</li>`;
-  const groups = GROUPS.map(g =>
+  const groups = GROUPS.map(g => g.link ? `<li>${link(g.link, here)}</li>` :
     `<li><button type="button" class="fsn-m-parent" aria-expanded="false" aria-controls="fsn-m-${g.id}">${g.label}${CHEVRON}</button>` +
     `<ul class="fsn-m-sub" id="fsn-m-${g.id}" hidden>${g.items.map(i => `<li>${link(i, here)}</li>`).join('')}</ul></li>`).join('');
   const top = TOP.map(i => `<li>${link(i, here)}</li>`).join('');
@@ -82,7 +86,7 @@ function mobile(here) {
 }
 
 function footer(here) {
-  const cols = GROUPS.map(g => {
+  const cols = GROUPS.filter(g => !g.link).map(g => {
     const items = [...(g.footExtra || []), ...g.items];
     return `<div><h2>${g.label}</h2><ul>${items.map(i => `<li>${link(i, here)}</li>`).join('')}</ul></div>`;
   });
@@ -133,7 +137,7 @@ for (const file of walk(root)) {
   if (ok) report.push([file, 'ok']);
 }
 
-const listed = new Set([...GROUPS.flatMap(g => g.items.map(i => i.href)), ...TOP.map(i => i.href), '/']);
+const listed = new Set([...GROUPS.flatMap(g => g.link ? [g.link.href] : g.items.map(i => i.href)), ...TOP.map(i => i.href), '/']);
 console.log('page'.padEnd(60), 'status'.padEnd(10), 'in menus');
 for (const [file, status] of report) {
   console.log(file.padEnd(60), status.padEnd(10), NOT_IN_MENUS.has(file) ? 'no (kept out on purpose)' : UNLINKED.has(file) ? 'no (unlinked, CCB-15)' : listed.has(urlOf(file)) ? 'yes' : 'NO');

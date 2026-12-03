@@ -59,15 +59,15 @@
           '<div><dt>Hours back per week</dt><dd data-out="week">0</dd></div>' +
           '<div><dt>Hours back per year</dt><dd data-out="year">0</dd></div>' +
           '<div><dt>What that is worth per year</dt><dd data-out="worth">$0</dd></div>' +
-          '<div><dt>Weeks until the AI Assessment pays for itself</dt><dd data-out="payback">Pick a task</dd></div>' +
+          '<div><dt>Weeks until the AI Roadmap pays for itself</dt><dd data-out="payback">Pick a task</dd></div>' +
         '</dl>' +
-        '<p class="roi-promise">The AI Assessment is $799, and if it does not find you five hours a week, you do not pay.</p>' +
+        '<p class="roi-promise">The AI Roadmap is $799, and if it does not find you five hours a week, you do not pay.</p>' +
         '<p class="roi-small">Illustrative estimate based on the numbers you entered. Your results depend on your business.</p>' +
       '</div>' +
       '<p class="roi-small roi-source">Outside research, not Full Signal results.</p>' +
       '</div>' +
       '<div class="roi-cta">' +
-        '<a class="' + esc(btnClass) + '" href="' + esc(book) + '" target="_blank" rel="noopener">Book your AI Assessment ' + arrow + '</a>' +
+        '<a class="' + esc(btnClass) + '" href="' + esc(book) + '" target="_blank" rel="noopener">Book your AI Roadmap ' + arrow + '</a>' +
         '<a class="roi-qa" href="' + esc(qa) + '" target="_blank" rel="noopener">Or bring your questions to a free Q&amp;A call</a>' +
       '</div>';
 

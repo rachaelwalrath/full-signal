@@ -13,7 +13,7 @@ import path from 'node:path';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 
 // Pages kept out of the menus on purpose. They are reached through a sign-up or an event, not browsing.
-const NOT_IN_MENUS = new Set(['gmac.html', 'ai-rollout/checklist.html', 'starter-kit/kit.html', 'use-cases/cpa-firm-overdue-invoices.html']);
+const NOT_IN_MENUS = new Set(['gmac.html', 'ai-rollout/checklist.html', 'starter-kit/kit.html', 'use-cases/cpa-firm-overdue-invoices.html', 'time-tracker.html']);
 // Pages the script does not touch at all (no site header of their own).
 const SKIP_FILES = new Set(['gmac.html', 'ai-rollout/checklist.html']);
 

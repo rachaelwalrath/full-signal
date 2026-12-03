@@ -730,3 +730,11 @@ a.cat{text-decoration:none}a.cat:hover{text-decoration:underline;text-underline-
 .rpt-table td:nth-child(4),.rpt-table td:nth-child(5){white-space:nowrap}
 .rpt-table th:nth-child(5){width:5.5em}
 .uc-body ul+p,.uc-body ol+p{margin-top:var(--space-5)}
+/* CCB-19: prompt block with a Copy button */
+.prompt-box{margin-top:var(--space-5);border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);overflow:hidden}
+.prompt-bar{display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);padding:var(--space-3) var(--space-3) var(--space-3) var(--space-5);border-bottom:1px solid var(--border)}
+.prompt-bar span{font-family:var(--font-mono);font-size:var(--text-xs);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.prompt-copy{padding:var(--space-2) var(--space-5)}
+.prompt-box pre{margin:0;padding:var(--space-5);font-family:var(--font-mono);font-size:.88rem;line-height:1.6;color:var(--text);white-space:pre-wrap;word-break:break-word}
+.calc-more{margin-top:var(--space-6);font-size:var(--text-sm);color:var(--muted)}
+.calc-more a{color:var(--accent);font-weight:600;text-underline-offset:3px}

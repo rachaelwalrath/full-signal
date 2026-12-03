@@ -138,3 +138,6 @@ console.log('page'.padEnd(60), 'status'.padEnd(10), 'in menus');
 for (const [file, status] of report) {
   console.log(file.padEnd(60), status.padEnd(10), NOT_IN_MENUS.has(file) ? 'no (kept out on purpose)' : UNLINKED.has(file) ? 'no (unlinked, CCB-15)' : listed.has(urlOf(file)) ? 'yes' : 'NO');
 }
+
+// The menus were just rewritten, which drops their click-tracking names and utm values: put them back (CCB-16).
+await import('./build-track.mjs');

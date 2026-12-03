@@ -51,9 +51,9 @@
 .fsn-mobile .fsn-m-parent{font-size:1.05rem;padding:14px 0}
 .fsn-mobile .fsn-m-sub a{font-weight:500;font-size:1rem}
 
-/* footer columns on styles.css pages: one column per header group */
-.f-grid{grid-template-columns:1.3fr repeat(5,minmax(0,1fr))}
-@media(max-width:1100px){.f-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.f-grid>div:first-child{grid-column:1/-1}}
+/* footer columns on styles.css pages: one column per header group (CRM, Blog, Company since CCB-15) */
+.f-grid{grid-template-columns:1.3fr repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.f-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.f-grid>div:first-child{grid-column:1/-1}}
 @media(max-width:560px){.f-grid{grid-template-columns:1fr 1fr}}
 
 /* footer columns on standalone pages */

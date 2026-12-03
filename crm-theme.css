@@ -1,0 +1,49 @@
+/* Light and dark mode on the CRM pages (CCB-16): /crm-scalability-assessment, /salesforce, /iris.
+   These pages keep their own fs-brand variable names (--ink, --paper, --hair ...). This file maps the
+   site's dark tokens from styles.css onto those names, so they follow exactly the same handling as the
+   rest of the site: the system setting on load, then the header toggle (/crm-theme.js).
+   No new colours: dark values are the styles.css dark tokens; label colours on dark are the page's own
+   sweep mixed with the dark text token so small text stays readable. */
+
+.fsn-right{display:flex;align-items:center;gap:8px}
+.theme-toggle{width:40px;height:40px;border-radius:50%;border:1px solid var(--hair);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;flex-shrink:0}
+.theme-toggle svg{width:18px;height:18px}
+
+/* the dark token set: applied by the toggle script, or by the system setting when scripts are off */
+[data-theme="dark"]{
+  --ink:#ededf2;--paper:#0f0f13;--field:#17171d;--hair:#2a2a33;--gray:#a3a3ae;--noise:#3a3a45;
+  /* tokens nav.css reads (dropdowns and mobile menu) */
+  --bg:#0f0f13;--text:#ededf2;--muted:#ededf2;--border:#2a2a33;--surface:#17171d;
+  /* the descending sweep, lifted toward the text colour for small labels and numerals on dark */
+  --s0:color-mix(in srgb,#D01F4E 55%,#ededf2);--s1:color-mix(in srgb,#C81F59 55%,#ededf2);--s2:color-mix(in srgb,#BF1F64 55%,#ededf2);
+  --s3:color-mix(in srgb,#B71F70 55%,#ededf2);--s4:color-mix(in srgb,#AE1F7B 55%,#ededf2);--s5:color-mix(in srgb,#A61F86 55%,#ededf2);
+  --s6:color-mix(in srgb,#9D1F91 55%,#ededf2);--s7:color-mix(in srgb,#90209A 55%,#ededf2);--s8:color-mix(in srgb,#8420A4 55%,#ededf2);
+  --s9:color-mix(in srgb,#7821AD 55%,#ededf2);--s10:color-mix(in srgb,#6B21B7 55%,#ededf2);--s11:color-mix(in srgb,#5F22C0 55%,#ededf2);
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){
+  --ink:#ededf2;--paper:#0f0f13;--field:#17171d;--hair:#2a2a33;--gray:#a3a3ae;--noise:#3a3a45;
+  --bg:#0f0f13;--text:#ededf2;--muted:#ededf2;--border:#2a2a33;--surface:#17171d;
+  --s0:color-mix(in srgb,#D01F4E 55%,#ededf2);--s1:color-mix(in srgb,#C81F59 55%,#ededf2);--s2:color-mix(in srgb,#BF1F64 55%,#ededf2);
+  --s3:color-mix(in srgb,#B71F70 55%,#ededf2);--s4:color-mix(in srgb,#AE1F7B 55%,#ededf2);--s5:color-mix(in srgb,#A61F86 55%,#ededf2);
+  --s6:color-mix(in srgb,#9D1F91 55%,#ededf2);--s7:color-mix(in srgb,#90209A 55%,#ededf2);--s8:color-mix(in srgb,#8420A4 55%,#ededf2);
+  --s9:color-mix(in srgb,#7821AD 55%,#ededf2);--s10:color-mix(in srgb,#6B21B7 55%,#ededf2);--s11:color-mix(in srgb,#5F22C0 55%,#ededf2);
+  color-scheme:dark;
+}}
+
+/* elements that put white text on --ink, or white on the sweep, keep readable pairs in dark */
+[data-theme="dark"] .btn-ink,[data-theme="dark"] .msg.you{color:var(--paper)}
+[data-theme="dark"] .sample-tag,[data-theme="dark"] .live-flag{background:#D01F4E}
+[data-theme="dark"] .ai-tag{color:color-mix(in srgb,#A01F8E 55%,#ededf2);background:rgba(160,31,142,.22)}
+[data-theme="dark"] .fair .box,[data-theme="dark"] .promise-box{background:rgba(157,31,145,.16)}
+[data-theme="dark"] .rec{background:rgba(208,31,78,.16)}
+[data-theme="dark"] .close-box .btn-white{background:#fff;color:#14141A}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme]) .btn-ink,:root:not([data-theme]) .msg.you{color:var(--paper)}
+  :root:not([data-theme]) .sample-tag,:root:not([data-theme]) .live-flag{background:#D01F4E}
+  :root:not([data-theme]) .ai-tag{color:color-mix(in srgb,#A01F8E 55%,#ededf2);background:rgba(160,31,142,.22)}
+  :root:not([data-theme]) .fair .box,:root:not([data-theme]) .promise-box{background:rgba(157,31,145,.16)}
+  :root:not([data-theme]) .rec{background:rgba(208,31,78,.16)}
+  :root:not([data-theme]) .close-box .btn-white{background:#fff;color:#14141A}
+}
+body{transition:background .3s,color .3s}

@@ -3,14 +3,14 @@
 // Events disappear automatically the day after `ends`.
 (function(){
   const POSTS = [
-    { slug: 'how-to-measure-if-ai-saves-time', title: 'How Do You Know If AI Actually Saved You Any Time?', cat: 'Workflows', date: '2026-10-19', tags: ['workflows','measurement','tools'] },
-    { slug: 'claude-skills-for-small-business', title: '6 Claude Skills Small Businesses Should Turn On (Then Make Their Own)', cat: 'Claude training', date: '2026-10-14', tags: ['claude','setup','workflows','skills'] },
-    { slug: 'prompting-is-only-half-the-story', title: 'Prompting Is Only Half the Story: Why Claude Skills Beat Better Prompts', cat: 'Claude training', date: '2026-10-14', tags: ['claude','setup','workflows','skills','prompts'] },
-    { slug: 'claude-prompts-small-business-marketing', title: '6 Claude Prompts for Small Business Marketing', cat: 'Claude training', date: '2026-10-14', tags: ['claude','workflows','prompts','marketing'] },
-    { slug: 'ai-consulting-for-small-agencies', title: 'AI Consulting for Small Agencies: How to Choose the Right Help', cat: 'AI strategy', date: '2026-10-08', tags: ['strategy','buying','workflows','consulting','agencies'] },
-    { slug: 'best-ai-workflow-consulting-services-for-firms', title: 'Best AI Workflow Consulting Services for Firms', cat: 'AI strategy', date: '2026-10-06', tags: ['strategy','buying','workflows','consulting'] },
-    { slug: 'the-hidden-cost-of-choosing-ai-tools-yourself', title: 'Why Choosing AI Tools Yourself Costs More Than You Think', cat: 'AI strategy', date: '2026-10-03', tags: ['strategy','buying','tools'] },
-    { slug: 'why-claude-gives-generic-answers', title: 'Why Claude Gives You Generic Answers, and the Setup That Fixes It', cat: 'Claude training', date: '2026-10-01', tags: ['claude','setup','workflows'] }
+    { slug: 'how-to-measure-if-ai-saves-time', title: 'How Do You Know If AI Actually Saved You Any Time?', cat: 'Get hours back', date: '2026-10-19', tags: ['workflows','measurement','tools'] },
+    { slug: 'claude-skills-for-small-business', title: '6 Claude Skills Small Businesses Should Turn On (Then Make Their Own)', cat: 'Claude setup', date: '2026-10-14', tags: ['claude','setup','workflows','skills'] },
+    { slug: 'prompting-is-only-half-the-story', title: 'Prompting Is Only Half the Story: Why Claude Skills Beat Better Prompts', cat: 'Claude setup', date: '2026-10-14', tags: ['claude','setup','workflows','skills','prompts'] },
+    { slug: 'claude-prompts-small-business-marketing', title: '6 Claude Prompts for Small Business Marketing', cat: 'Claude setup', date: '2026-10-14', tags: ['claude','workflows','prompts','marketing'] },
+    { slug: 'ai-consulting-for-small-agencies', title: 'AI Consulting for Small Agencies: How to Choose the Right Help', cat: 'Choosing AI help', date: '2026-10-08', tags: ['strategy','buying','workflows','consulting','agencies'] },
+    { slug: 'best-ai-workflow-consulting-services-for-firms', title: 'Best AI Workflow Consulting Services for Firms', cat: 'Choosing AI help', date: '2026-10-06', tags: ['strategy','buying','workflows','consulting'] },
+    { slug: 'the-hidden-cost-of-choosing-ai-tools-yourself', title: 'Why Choosing AI Tools Yourself Costs More Than You Think', cat: 'Choosing AI help', date: '2026-10-03', tags: ['strategy','buying','tools'] },
+    { slug: 'why-claude-gives-generic-answers', title: 'Why Claude Gives You Generic Answers, and the Setup That Fixes It', cat: 'Claude setup', date: '2026-10-01', tags: ['claude','setup','workflows'] }
   ];
   const EVENTS = [
     { title: 'Bring One Task You Redo Every Week', when: 'Thu, Dec 3 · 11 AM–12 PM PT', ends: '2026-12-03', label: 'Free · Live on Zoom', img: '/cover-webinar-dec3.png', href: '/webinar', cta: 'Save my free seat', ctaHref: 'https://luma.com/ozir7ugt' }

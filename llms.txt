@@ -6,9 +6,9 @@ Full Signal Advisory helps consultants, advisors, agencies, and expert teams tur
 
 ## Advisory
 
-Fixed-scope engagements, done for you. Most firms should start with the $999 AI Assessment.
+Fixed-scope engagements, done for you. Most firms should start with the $799 AI Roadmap.
 
-- [AI Assessment](https://www.fullsignaladvisory.com/advisory#check): $999. A 45-minute conversation, a visual report in 48 hours, and a review call. Credited toward whatever comes next, with no time limit. If we don't find at least 5 hours a week you can get back, you get a full refund.
+- [AI Roadmap](https://www.fullsignaladvisory.com/advisory#check): $799. A 45-minute conversation, a visual report in 48 hours, and a review call. Credited toward whatever comes next, with no time limit. If we don't find at least 5 hours a week you can get back, you get a full refund.
 - [Signal Audit](https://www.fullsignaladvisory.com/advisory#audit): $5K–$10K, 2 weeks, fixed scope. For leadership teams who need to agree on where AI goes first, and what it's worth.
 - [Signal Sprint](https://www.fullsignaladvisory.com/advisory#sprint): $20K–$35K, 6 weeks, fixed scope. For firms ready to put one or two high-ROI workflows into production.
 - [Signal Brain](https://www.fullsignaladvisory.com/advisory#brain): $50K–$80K, 3 months, 20 interview sessions. For firms whose expertise is the product, and whose biggest risk is losing it.
@@ -33,6 +33,6 @@ Three pages, one for each step: decide (HubSpot or Salesforce), build (the Sales
 
 ## Contact
 
-- [Contact](https://www.fullsignaladvisory.com/contact): Book a free Q&A call or an AI Assessment. Every call happens on Zoom.
+- [Contact](https://www.fullsignaladvisory.com/contact): Book a free Q&A call or an AI Roadmap. Every call happens on Zoom.
 - Email: rachael.walrath@fullsignaladvisory.com
 - LinkedIn: https://www.linkedin.com/in/rachaelw/

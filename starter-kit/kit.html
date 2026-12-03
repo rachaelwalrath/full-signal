@@ -246,10 +246,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 (function(){
   var b=document.querySelector('[data-copy]'),out=document.querySelector('.copied');if(!b)return;
   b.addEventListener('click',function(){
-    var t=[].map.call(document.querySelectorAll('.blanks li'),function(li){return li.querySelector('h2').textContent.replace(/^s*(d)s*/,'$1. ').toUpperCase()+'
-'+li.querySelector('.tpl').textContent}).join('
-
-');
+    var t=[].map.call(document.querySelectorAll('.blanks li'),function(li){return li.querySelector('h2').textContent.replace(/^\s*(\d)\s*/,'$1. ').toUpperCase()+'\n'+li.querySelector('.tpl').textContent}).join('\n\n');
     (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){out.textContent='Copied. Paste it into a document and fill in the brackets.'},function(){out.textContent='Copy did not work in this browser. Select the grey boxes below instead.'});
   });
 })();

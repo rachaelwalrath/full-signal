@@ -115,19 +115,49 @@
   <nav class="mobile-nav" id="mnav" aria-label="Mobile"><div class="wrap"><!--fsn:mnav--><ul class="fsn-m"><li><a data-track="use-cases-mnav-home" href="/">Home</a></li><li><button data-track="use-cases-mnav-crm" type="button" class="fsn-m-parent" aria-expanded="false" aria-controls="fsn-m-crm">CRM<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="fsn-m-sub" id="fsn-m-crm" hidden><li><a data-track="use-cases-mnav-hubspot-or-salesforce" href="/crm-scalability-assessment">HubSpot or Salesforce?</a></li><li><a data-track="use-cases-mnav-salesforce-for-small-and" href="/salesforce">Salesforce for Small and Medium Businesses</a></li><li><a data-track="use-cases-mnav-iris" href="/iris">Iris</a></li></ul></li><li><a data-track="use-cases-mnav-use-cases" href="/use-cases" aria-current="page">Use cases</a></li><li><button data-track="use-cases-mnav-blog" type="button" class="fsn-m-parent" aria-expanded="false" aria-controls="fsn-m-blog">Blog<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="fsn-m-sub" id="fsn-m-blog" hidden><li><a data-track="use-cases-mnav-all-posts" href="/blog">All posts</a></li><li><a data-track="use-cases-mnav-how-do-you-know" href="/blog/how-to-measure-if-ai-saves-time">How Do You Know If AI Actually Saved You Any Time?</a></li><li><a data-track="use-cases-mnav-6-claude-prompts-for" href="/blog/claude-prompts-small-business-marketing">6 Claude Prompts for Small Business Marketing</a></li><li><a data-track="use-cases-mnav-6-claude-skills-small" href="/blog/claude-skills-for-small-business">6 Claude Skills Small Businesses Should Use</a></li><li><a data-track="use-cases-mnav-why-claude-skills-beat" href="/blog/prompting-is-only-half-the-story">Why Claude Skills Beat Better Prompts</a></li><li><a data-track="use-cases-mnav-ai-consulting-for-small" href="/blog/ai-consulting-for-small-agencies">AI Consulting for Small Agencies: How to Choose</a></li><li><a data-track="use-cases-mnav-best-ai-workflow-consulting" href="/blog/best-ai-workflow-consulting-services-for-firms">Best AI Workflow Consulting Services for Firms</a></li><li><a data-track="use-cases-mnav-why-choosing-ai-tools" href="/blog/the-hidden-cost-of-choosing-ai-tools-yourself">Why Choosing AI Tools Yourself Costs More Than You Think</a></li><li><a data-track="use-cases-mnav-why-claude-gives-you" href="/blog/why-claude-gives-generic-answers">Why Claude Gives You Generic Answers, and the Setup That Fixes It</a></li></ul></li><li><a data-track="use-cases-mnav-about" href="/about">About</a></li><li><a data-track="use-cases-mnav-contact" href="/contact">Contact</a></li></ul><!--/fsn:mnav--><a data-track="use-cases-mnav-book-an-ai-roadmap" href="https://meetings-na2.hubspot.com/rwalrath/ai-assessment?utm_source=website&amp;utm_medium=site&amp;utm_content=use-cases-mnav-book-an-ai-roadmap" target="_blank" rel="noopener" class="btn btn-primary">Book an AI Roadmap</a></div></nav>
 </header>
 <main id="main">
-  <section class="page-hero">
+  <section class="page-hero uc-hero">
     <div class="wrap">
       <p class="eyebrow">Use cases</p>
-      <h1>See what the work <em>looks like.</em></h1>
-      <p class="lede">Detailed examples of the repeat work we take off an owner's plate. Each one is a made-up firm, so you can see the whole picture.</p>
+      <h1>See where your week gets stuck.</h1>
+      <p class="lede">In most businesses, the lost hours trace back to one step that waits on one person. Below are real examples of that step, business by business, and what changes once it's cleared.</p>
+      <figure class="fs-stuck" role="img" aria-label="Work flows through five steps. One step can only take one job at a time, so work piles up in front of it and nothing reaches Paid. When that step is cleared, the pile drains and paid invoices climb.">
+        <svg viewBox="0 0 880 360" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="fsSweep" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#ca1f56"/><stop offset=".5" stop-color="#a21f8b"/><stop offset="1" stop-color="#6721b9"/>
+            </linearGradient>
+          </defs>
+          <g id="fsLanes"></g>
+          <g id="fsLabels"></g>
+          <g id="fsTokens"></g>
+          <g id="fsPill" class="pill" opacity="0">
+            <rect x="0" y="0" width="150" height="26" rx="4"/>
+            <text x="75" y="17.5" text-anchor="middle">THE STUCK STEP</text>
+          </g>
+          <text id="fsCaption" class="caption" x="0" y="320"></text>
+          <text id="fsCountLbl" class="lbl" x="880" y="282" text-anchor="end">INVOICES PAID</text>
+          <text id="fsCount" class="count" x="880" y="324" text-anchor="end" fill="url(#fsSweep)">0</text>
+          <text id="fsNote" class="note" x="0" y="350">ILLUSTRATIVE</text>
+        </svg>
+      </figure>
+      <p class="stuck-line">Find the one that looks like yours.</p>
+      <a href="#examples" class="more-link" data-track="usecases-header-examples">See the examples <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   </section>
-  <section style="padding-top:clamp(var(--space-10),5vw,var(--space-16))">
+  <section id="examples" style="padding-top:clamp(var(--space-10),5vw,var(--space-16))">
     <div class="wrap">
       <div class="uc-grid">
-        <a data-track="use-cases-section-example-how-a-cpa" class="uc-card" href="/use-cases/cpa-firm-overdue-invoices"><span class="tag">Example</span><h2>How a CPA firm could stop chasing overdue invoices by hand</h2><p>An eight-person firm, $19,300 more than 30 days late, and about 6 partner hours a week spent chasing it.</p><span class="go">Read the example <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <a class="uc-card" href="/use-cases/cpa-firm-overdue-invoices" data-track="usecases-card-cpa"><span class="tag">Example</span><h2>How a CPA firm could stop chasing overdue invoices by hand</h2><dl><div><dt>The stuck step</dt><dd>Every Monday the managing partner opens the QuickBooks aging report, exports it, and checks it against Stripe to see who already paid by card.</dd></div><div><dt>What it costs</dt><dd>About 6 hours a week of partner time, and $48,200 outstanding, of which $19,300 is more than 30 days late.</dd></div><div><dt>What changes once it's cleared</dt><dd>The partner stops building the Monday list. It is waiting for her, already checked against Stripe.</dd></div></dl><span class="go">Read the example <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       </div>
+    </div>
+  </section>
+  <section class="uc-close">
+    <div class="wrap">
+      <h2>Want to find yours?</h2>
+      <div class="hero-cta">
+        <a href="https://meetings-na2.hubspot.com/rwalrath/ai-assessment?utm_source=website&amp;utm_medium=site&amp;utm_content=usecases-close-book" target="_blank" rel="noopener" class="btn btn-primary" data-track="usecases-close-book">Book your AI Roadmap <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <span class="qa"><a href="https://meetings-na2.hubspot.com/rwalrath/bring-your-questions?utm_source=website&amp;utm_medium=site&amp;utm_content=usecases-close-qa" target="_blank" rel="noopener" data-track="usecases-close-qa">Or book a free 30-minute Q&amp;A</a></span>
     </div>
   </section>
 </main>
@@ -219,6 +249,7 @@ document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',(
 document.querySelector('.viewer').addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});})();
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script src="/stuck-step.js" defer></script>
 <script src="/nav.js" defer></script>
 <script src="/track.js" defer></script>
 </body>

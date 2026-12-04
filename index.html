@@ -122,63 +122,45 @@
       </div>
     </div>
   </section>
-  <section id="sample-report" class="samples">
-    <div class="wrap">
-      <div class="time-head">
-        <div>
-          <p class="eyebrow">Sample report</p>
-          <h2>See what you get in 48 hours.</h2>
+  <section id="sample-report" class="sr">
+    <div class="wrap sr-grid">
+      <div class="sr-copy">
+        <p class="eyebrow">The sample report</p>
+        <h2>Plan in 48 Hours, Not Months</h2>
+        <a href="#time" class="sr-jump" data-track="home-sample-jump-savings">See how much time our report can save you</a>
+        <p class="sr-lede">After one 45-minute conversation, you get a working plan within 48 hours, so you and your team have a starting point on day one.</p>
+        <div class="sr-tabs" role="tablist" aria-label="What the report covers" aria-orientation="vertical">
+          <div class="sr-point">
+            <button type="button" role="tab" id="sr-tab-quickwins" aria-controls="sr-report" aria-selected="true" tabindex="0" data-page="4" data-track="home-sample-tab-quickwins">Quick Wins</button>
+            <p class="sr-body">The repeat tasks to take off your week first, ranked by the hours they give back.</p>
+            <span class="sr-fill" aria-hidden="true"><i></i></span>
+          </div>
+          <div class="sr-point">
+            <button type="button" role="tab" id="sr-tab-impact" aria-controls="sr-report" aria-selected="false" tabindex="-1" data-page="4" data-track="home-sample-tab-impact">Impact Against Effort</button>
+            <p class="sr-body">Every idea sorted by what it gives back and what it takes to set up, so you know what to start Monday and what to skip.</p>
+            <span class="sr-fill" aria-hidden="true"><i></i></span>
+          </div>
+          <div class="sr-point">
+            <button type="button" role="tab" id="sr-tab-tools" aria-controls="sr-report" aria-selected="false" tabindex="-1" data-page="5" data-track="home-sample-tab-tools">The Tools</button>
+            <p class="sr-body">The AI tools that fit how you already work, starting with the ones you pay for. Claude or ChatGPT, whichever your team uses.</p>
+            <span class="sr-fill" aria-hidden="true"><i></i></span>
+          </div>
+          <div class="sr-point">
+            <button type="button" role="tab" id="sr-tab-plan" aria-controls="sr-report" aria-selected="false" tabindex="-1" data-page="6" data-track="home-sample-tab-plan">The Plan</button>
+            <p class="sr-body">A four-day plan with step-by-step setup instructions. Do it yourself, or have us do it.</p>
+            <span class="sr-fill" aria-hidden="true"><i></i></span>
+          </div>
+          <div class="sr-point">
+            <button type="button" role="tab" id="sr-tab-savings" aria-controls="sr-report" aria-selected="false" tabindex="-1" data-page="7" data-track="home-sample-tab-savings">Your Savings in Real Dollars</button>
+            <p class="sr-body">The hours we found, priced at what your time is worth. If we don't find at least five hours a week, you get a full refund.</p>
+            <span class="sr-fill" aria-hidden="true"><i></i></span>
+          </div>
         </div>
-        <p class="lede">The report you receive after the 45 minutes: your quick wins, the tools that fit, the plan, and what it's worth in dollars.</p>
       </div>
-      <p class="rpt-note">Sample report. Example firm, mock data.</p>
-      <div class="rpt" data-rpt tabindex="0" aria-roledescription="carousel" aria-label="Sample AI Roadmap report for an example CPA firm. Use the arrow keys or the previous and next buttons to turn the pages.">
-        <div class="rpt-viewport">
-          <div class="rpt-track">
-            <div class="rpt-page rpt-cover" role="group" aria-roledescription="slide" aria-label="Page 1 of 8: Cover">
-              <div class="rpt-head"><span>Full Signal Advisory</span><b>Sample report</b></div>
-              <div class="rpt-body" style="display:flex;flex-direction:column;justify-content:center">
-                <p class="eyebrow" style="margin-bottom:var(--space-3)">Sample report · Mock data</p>
-                <div class="big">AI Roadmap report</div>
-                <p class="firm"><b>Hollis &amp; Park CPAs</b> (example firm)</p>
-                <p class="by">Prepared by Full Signal Advisory</p>
-              </div>
-              <div class="rpt-foot">Sample report. Example firm, mock data.</div>
-            </div>
-            <div class="rpt-page" role="group" aria-roledescription="slide" aria-label="Page 2 of 8: Executive summary">
-              <div class="rpt-head"><span>02 · Executive summary</span><b>Hollis &amp; Park</b></div>
-              <div class="rpt-body">
-                <h3>The biggest time sink is collecting money you're already owed.</h3>
-                <p>About 6 partner hours a week go to chasing payment, with $19,300 more than 30 days late. Five changes, three of them in tools the firm already pays for, take that work off the partners within four days.</p>
-                <div class="rpt-kpis">
-                  <div><b>~6.5 hrs</b><span>found per week</span></div>
-                  <div><b>$19,300</b><span>more than 30 days late</span></div>
-                  <div><b>4 days</b><span>to have it running</span></div>
-                </div>
-              </div>
-              <div class="rpt-foot">Sample report. Example firm, mock data.</div>
-            </div>
-            <div class="rpt-page" role="group" aria-roledescription="slide" aria-label="Page 3 of 8: Your week as it could look">
-              <div class="rpt-head"><span>03 · Your week as it could look</span><b>The mock</b></div>
-              <div class="rpt-body">
-                <div class="rpt-mock">
-                  <div class="mh">Monday 7:30 AM, Morning pulse <span>Example · Mock data</span></div>
-                  <dl>
-                    <dt>Came in yesterday</dt><dd>$6,420 from 4 clients</dd>
-                    <dt>Owed</dt><dd>$48,200, of which $19,300 is past 30 days</dd>
-                    <dt>Needs you today</dt><dd>3 calls
-                      <ul>
-                        <li>Riverbend Dental, 62 days, $4,800. Has always paid, likely an oversight.</li>
-                        <li>Coastline Landscaping, 74 days, $2,150. Second reminder ignored.</li>
-                        <li>Ortega Family Trust, 91 days, $3,900. Partner decision.</li>
-                      </ul></dd>
-                    <dt>Reminders drafted</dt><dd>11, waiting for review</dd>
-                  </dl>
-                </div>
-              </div>
-              <div class="rpt-foot">Sample report. Example firm, mock data.</div>
-            </div>
-            <div class="rpt-page" role="group" aria-roledescription="slide" aria-label="Page 4 of 8: Quick wins">
+      <div class="sr-report">
+        <div class="sr-frame" id="sr-report" role="tabpanel" aria-labelledby="sr-tab-quickwins">
+          <div class="sr-paper">
+<div hidden class="rpt-page" data-page="4" role="img" aria-label="Sample AI Roadmap report, page 4 of 8: Quick wins. Example firm, mock data.">
               <div class="rpt-head"><span>04 · Quick wins</span><b>Impact against effort</b></div>
               <div class="rpt-body">
                 <div class="rpt-grid2">
@@ -190,7 +172,7 @@
               </div>
               <div class="rpt-foot">Sample report. Example firm, mock data.</div>
             </div>
-            <div class="rpt-page" role="group" aria-roledescription="slide" aria-label="Page 5 of 8: The tools">
+<div hidden class="rpt-page" data-page="5" role="img" aria-label="Sample AI Roadmap report, page 5 of 8: The tools. Example firm, mock data.">
               <div class="rpt-head"><span>05 · The tools</span><b>Start with what you pay for</b></div>
               <div class="rpt-body">
                 <table class="rpt-table">
@@ -206,7 +188,7 @@
               </div>
               <div class="rpt-foot">Sample report. Example firm, mock data.</div>
             </div>
-            <div class="rpt-page" role="group" aria-roledescription="slide" aria-label="Page 6 of 8: The four-day plan">
+<div hidden class="rpt-page" data-page="6" role="img" aria-label="Sample AI Roadmap report, page 6 of 8: The four-day plan. Example firm, mock data.">
               <div class="rpt-head"><span>06 · The four-day plan</span><b>Running by Friday</b></div>
               <div class="rpt-body">
                 <ol class="rpt-days">
@@ -218,7 +200,7 @@
               </div>
               <div class="rpt-foot">Sample report. Example firm, mock data.</div>
             </div>
-            <div class="rpt-page" role="group" aria-roledescription="slide" aria-label="Page 7 of 8: What it's worth">
+<div hidden class="rpt-page" data-page="7" role="img" aria-label="Sample AI Roadmap report, page 7 of 8: What it's worth. Example firm, mock data.">
               <div class="rpt-head"><span>07 · What it's worth</span><b>Illustrative</b></div>
               <div class="rpt-body">
                 <div class="rpt-kpis">
@@ -230,28 +212,22 @@
               </div>
               <div class="rpt-foot">Sample report. Example firm, mock data.</div>
             </div>
-            <div class="rpt-page" role="group" aria-roledescription="slide" aria-label="Page 8 of 8: Next step">
-              <div class="rpt-head"><span>08 · Next step</span><b>What we would build first</b></div>
-              <div class="rpt-body">
-                <h3>Start with the Monday invoice chase.</h3>
-                <p>It's the biggest block of partner time and it runs on tools the firm already has. On the review call we walk through this report together, page by page, and agree what goes first.</p>
-                <p>The $799 counts toward anything you do with Full Signal next.</p>
-              </div>
-              <div class="rpt-foot">Sample report. Example firm, mock data.</div>
-            </div>
           </div>
         </div>
-        <div class="rpt-controls">
-          <button data-track="home-sample-report-previous-page" type="button" class="rpt-btn" data-rpt-prev aria-label="Previous page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
-          <button data-track="home-sample-report-next-page" type="button" class="rpt-btn" data-rpt-next aria-label="Next page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
-          <span class="rpt-count" aria-live="polite">Page 1 of 8</span>
-          <span class="rpt-title">Cover</span>
+        <p class="sr-page" aria-live="polite">Page 4 of 8</p>
+      </div>
+      <form class="sr-form" action="https://fullsignal-newsletter-837860.beehiiv.com/subscribe" method="get" target="_blank" rel="noopener" data-sr-form>
+        <label for="sr-email" class="sr-label">Download the full 8-page sample report.</label>
+        <div class="sr-row">
+          <input data-track="home-sample-email" id="sr-email" name="email" type="email" required autocomplete="email" placeholder="you@yourcompany.com" />
+          <input type="hidden" name="utm_source" value="website" />
+          <input type="hidden" name="utm_medium" value="site" />
+          <input type="hidden" name="utm_campaign" value="sample-report" />
+          <button type="submit" class="btn btn-primary" data-track="home-sample-download">Send me the report</button>
         </div>
-      </div>
-      <a data-track="home-sample-report-read-the-full-example" href="/use-cases/cpa-firm-overdue-invoices" class="rpt-more">Read the full example</a>
-      <div class="time-cta">
-        <a data-track="home-sample-report-book-your-ai-roadmap" href="https://meetings-na2.hubspot.com/rwalrath/ai-assessment?utm_source=website&amp;utm_medium=site&amp;utm_content=home-sample-report-book-your-ai-roadmap" target="_blank" rel="noopener" class="btn btn-primary">Book your AI Roadmap <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
+        <p class="sr-small">We'll email the PDF. You'll also get the Full Signal newsletter, and you can unsubscribe anytime.</p>
+        <p class="sr-done" role="status" hidden>Check your inbox.</p>
+      </form>
     </div>
   </section>
   <section id="time" class="time">
@@ -424,7 +400,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script src="/roi-calculator.js" defer></script>
-<script src="/report-slider.js" defer></script>
+<script src="/sample-report.js" defer></script>
 <script src="/nav.js" defer></script>
 <script src="/track.js" defer></script>
 </body>

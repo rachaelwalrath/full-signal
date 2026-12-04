@@ -780,3 +780,34 @@ a.cat{text-decoration:none}a.cat:hover{text-decoration:underline;text-underline-
 .uc-close .hero-cta{justify-content:center;margin-top:var(--space-8)}
 .uc-close .qa{display:block;margin-top:var(--space-4);font-size:var(--text-sm);color:var(--muted)}
 .uc-close .qa a{color:var(--accent);font-weight:600;text-underline-offset:3px}
+/* ---------- CCB-21: homepage sample report section ---------- */
+.sr-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-areas:"report copy" "report form";column-gap:clamp(var(--space-8),5vw,var(--space-16));row-gap:var(--space-8);align-items:start}
+.sr-copy{grid-area:copy}.sr-report{grid-area:report;position:sticky;top:96px}.sr-form{grid-area:form}
+.sr-copy h2{max-width:none}
+.sr-jump{display:inline-block;margin-top:var(--space-3);font-size:var(--text-sm);font-weight:600;color:var(--accent);text-underline-offset:3px}
+.sr-lede{color:var(--muted);font-size:var(--text-base);margin-top:var(--space-5);max-width:52ch}
+.sr-tabs{margin-top:var(--space-8);border-top:1px solid var(--border)}
+.sr-point{position:relative;border-bottom:1px solid var(--border);padding-block:var(--space-4)}
+.sr-point [role="tab"]{all:unset;cursor:pointer;display:block;width:100%;font-family:var(--font-display);font-weight:600;font-size:var(--text-lg);letter-spacing:-.01em;line-height:1.25;color:var(--faint);transition:color .2s}
+.sr-point [role="tab"]:hover{color:var(--muted)}
+.sr-point [role="tab"]:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.sr-point.open [role="tab"]{color:var(--text);font-size:var(--text-base)}
+.sr-body{display:none;color:var(--muted);font-size:var(--text-sm);margin-top:var(--space-2);max-width:48ch}
+.sr-point.open .sr-body{display:block}
+.sr-fill{position:absolute;left:0;right:0;bottom:-1px;height:2px;overflow:hidden}
+.sr-fill i{display:block;height:100%;background:var(--grad);transform:scaleX(0);transform-origin:left}
+.sr-still .sr-fill{display:none}
+/* the report is always white paper, in light and dark, inside a thin field-colour frame */
+.sr-frame{padding:10px;border-radius:calc(var(--radius-lg) + 6px);background:var(--surface);border:1px solid var(--border)}
+.sr-paper{--bg:#ffffff;--surface:#f7f7f9;--text:#15151b;--muted:#5d5d68;--faint:#8a8a96;--border:#e4e4ea;--accent:#ca1f56;--accent-soft:#fbeef3;color-scheme:light;background:#ffffff;color:#15151b;border-radius:var(--radius-lg);overflow:hidden}
+.sr-paper .rpt-page{height:440px}
+.sr-page{font-family:var(--font-mono);font-size:var(--text-xs);letter-spacing:.1em;color:var(--accent);margin-top:var(--space-3)}
+.sr-label{display:block;font-family:var(--font-display);font-weight:600;font-size:var(--text-base)}
+.sr-row{display:flex;gap:var(--space-3);margin-top:var(--space-3);flex-wrap:wrap}
+.sr-row input[type=email]{flex:1 1 220px;min-width:0;font:inherit;font-size:var(--text-sm);padding:var(--space-3) var(--space-4);border:1.5px solid var(--border);border-radius:999px;background:var(--bg);color:var(--text)}
+.sr-row input[type=email]:focus{outline:none;border-color:var(--accent)}
+.sr-small{font-size:var(--text-xs);color:var(--muted);margin-top:var(--space-3);max-width:52ch}
+.sr-done{font-weight:600;color:var(--accent);margin-top:var(--space-3)}
+@media(max-width:900px){.sr-grid{grid-template-columns:1fr;grid-template-areas:"copy" "report" "form"}.sr-report{position:static}.sr-paper .rpt-page{height:auto;min-height:380px}}
+.sr-paper .rpt-page[hidden]{display:none}
+@media(max-width:900px){.sr-grid{grid-template-columns:minmax(0,1fr)}}

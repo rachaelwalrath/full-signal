@@ -1,7 +1,7 @@
 // Homepage sample report section (CCB-21). Five points as tabs beside the matching report page.
 // The open point's line fills over 7 seconds, then the next point opens; any click or key press on a
 // point stops auto-advance for good. Reduced motion: no auto-advance and no fill. Auto-advance only
-// runs while the section is on screen. The download form opens the Beehiiv subscribe page.
+// runs while the section is on screen. The download is a link to /get/sample-report (CCB-23).
 (function(){
   var sec=document.querySelector('.sr');if(!sec)return;
   var tabs=[].slice.call(sec.querySelectorAll('[role="tab"]'));
@@ -45,10 +45,4 @@
     raf=requestAnimationFrame(tick);
   }
 
-  // download form: Beehiiv subscribe page in a new tab, with the email and the sample-report tag
-  var form=sec.querySelector('[data-sr-form]');
-  if(form)form.addEventListener('submit',function(){
-    if(!form.checkValidity())return;
-    setTimeout(function(){form.querySelector('.sr-done').hidden=false},50);
-  });
 })();

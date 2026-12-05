@@ -811,3 +811,27 @@ a.cat{text-decoration:none}a.cat:hover{text-decoration:underline;text-underline-
 @media(max-width:900px){.sr-grid{grid-template-columns:1fr;grid-template-areas:"copy" "report" "form"}.sr-report{position:static}.sr-paper .rpt-page{height:auto;min-height:380px}}
 .sr-paper .rpt-page[hidden]{display:none}
 @media(max-width:900px){.sr-grid{grid-template-columns:minmax(0,1fr)}}
+/* ---------- CCB-23: hidden /get download pages ---------- */
+.get{padding-block:clamp(var(--space-12),7vw,var(--space-24))}
+.get-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(var(--space-8),5vw,var(--space-16));align-items:start}
+.get h1{font-size:var(--text-2xl);max-width:16ch}
+.get-lines{list-style:none;display:grid;gap:var(--space-3);margin-top:var(--space-6);max-width:52ch}
+.get-lines li{padding-left:22px;position:relative;color:var(--muted)}
+.get-lines li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;border-radius:2px;background:var(--grad)}
+.get-pic{margin-top:var(--space-8);max-width:420px;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border);background:#fff}
+.get-pic img,.get-pic svg{display:block;width:100%;height:auto}
+.get-form{display:grid;gap:var(--space-4);padding:clamp(var(--space-6),3vw,var(--space-8));border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface)}
+.get-field{display:grid;gap:var(--space-2);font-size:var(--text-sm);font-weight:600}
+.get-field input,.get-field select{font:inherit;font-weight:400;font-size:var(--text-base);padding:var(--space-3) var(--space-4);border:1.5px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text)}
+.get-field input:focus,.get-field select:focus{outline:none;border-color:var(--accent)}
+.get-form .btn{justify-content:center}
+.get-form .btn[disabled]{opacity:.6;cursor:wait}
+.get-small{font-size:var(--text-xs);color:var(--muted)}
+.get-msg{font-size:var(--text-sm);color:var(--accent);font-weight:600}
+.get-thanks h1{max-width:22ch}
+.get-thanks .hero-cta{margin-top:var(--space-8)}
+.get-next{margin-top:var(--space-16);padding-top:var(--space-10);border-top:1px solid var(--border)}
+.get-next h2{font-size:var(--text-xl);max-width:none}
+.get-next .hero-cta{margin-top:var(--space-5)}
+.sr-form .btn{margin-top:var(--space-2)}
+@media(max-width:860px){.get-grid{grid-template-columns:minmax(0,1fr)}}
